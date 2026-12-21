@@ -1,0 +1,23 @@
+<div>
+    <label for="msgType">Тип повідомлення</label><br />
+    <select id="msgType" name="msgType" required>
+      <option value="Відгук">Відгук</option>
+      <option value="Скарга">Скарга</option>
+      <option value="Пропозиція">Пропозиція</option>
+    </select>
+  </div>
+
+  <div>
+    <label for="message">Текст повідомлення</label><br />
+    <textarea id="message" name="message" rows="4" placeholder="Напишіть відгук або скаргу" title="Напишіть відгук або скаргу" required></textarea>
+  </div>
+
+  <div>
+    <button type="submit">Надіслати</button>
+  </div>
+</form>
+
+<p id="statusBox"></p>
+
+<h2>Надіслані повідомлення</h2>
+<div id="messagesList"></div>
